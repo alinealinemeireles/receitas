@@ -1,0 +1,16 @@
+# Bolo de Chocolate
+
+## Ingredientes
+
+- 3 ovos
+- 2 chávenas de farinha
+- 1 chávena de açúcar
+- 1 chávena de chocolate em pó
+- 1 chávena de leite
+- 1 colher de fermento
+
+## Preparação
+
+1. Misturar os ingredientes.
+2. Colocar numa forma.
+3. Levar ao forno durante 35 minutos.
