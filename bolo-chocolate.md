@@ -14,3 +14,10 @@
 1. Misturar os ingredientes.
 2. Colocar numa forma.
 3. Levar ao forno durante 35 minutos.
+
+## Cobertura
+
+- 200 g de chocolate
+- 1 pacote de natas
+
+Derreter o chocolate com as natas e cobrir o bolo.
