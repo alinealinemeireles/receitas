@@ -1,6 +1,6 @@
 # Receitas da Avó e de Natal
 
-Atualiza descrição do repositório na conflito-2
+Este repositório organiza as melhores receitas caseiras.
 
 ## Receitas disponíveis
 
