@@ -15,4 +15,4 @@
 3. Colocar numa forma.
 4. Levar ao forno durante 40 minutos.
 5. deixar repousar 10 minutos no forno.
-6. Comer
+6. Comer tudo
