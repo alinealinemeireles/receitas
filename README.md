@@ -1,4 +1,4 @@
-# Livro de Receitas
+# Receitas da Avó
 
 Este repositório contém as minhas receitas favoritas.
 
