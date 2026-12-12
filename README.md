@@ -1,4 +1,4 @@
-# Receitas de Natal
+# Receitas da Avó e de Natal
 
 Este repositório contém as minhas receitas favoritas.
 
