@@ -1,6 +1,6 @@
 # Receitas da Avó e de Natal
 
-Este repositório contém as minhas receitas favoritas.
+Este repositório reúne receitas tradicionais da família.
 
 ## Receitas disponíveis
 
