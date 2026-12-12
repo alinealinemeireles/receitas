@@ -1,6 +1,6 @@
 # Receitas da Avó e de Natal
 
-Este repositório organiza as melhores receitas caseiras.
+Este repositório reúne receitas tradicionais da família e organiza as melhores receitas caseiras.
 
 ## Receitas disponíveis
 
