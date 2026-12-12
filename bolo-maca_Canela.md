@@ -27,4 +27,4 @@
 
 - Utilizar canela do Celeiro -  boa qualidade.
 - Deixar arrefecer antes de servir.
-- servir
+- degostar 
