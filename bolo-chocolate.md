@@ -27,3 +27,8 @@ Derreter o chocolate com as natas e cobrir o bolo.
 - Utilizar chocolate de boa qualidade.
 - Deixar arrefecer antes de servir.
 - Conservar no frigorífico.
+
+12-12-2026
+
+Comentarios da receita 
+excelente 
