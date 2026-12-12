@@ -1,4 +1,4 @@
-# Livro de Receitas
+# Receitas de Natal
 
 Este repositório contém as minhas receitas favoritas.
 
