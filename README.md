@@ -1,6 +1,6 @@
 # Receitas da Avó e de Natal
 
-Este repositório contém as minhas receitas favoritas.
+Atualiza descrição do repositório na conflito-2
 
 ## Receitas disponíveis
 
