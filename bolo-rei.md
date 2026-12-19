@@ -19,3 +19,7 @@
 
 1. Preparar a massa.
 2. Misturar os ingredientes.
+
+## Dica para servir
+
+Servir acompanhado de chá ou café.
