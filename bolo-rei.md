@@ -14,3 +14,8 @@
 3. Moldar o bolo.
 4. Deixar levedar.
 5. Levar ao forno.
+
+## Preparação (em desenvolvimento)
+
+1. Preparar a massa.
+2. Misturar os ingredientes.
