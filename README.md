@@ -19,3 +19,5 @@ controlo de versões, branches e colaboração.
 Este projeto serve para praticar Git e GitHub.
 
 Projeto de receitas desenvolvido pela turma UC00617.
+
+Novidade: sopa da avó
