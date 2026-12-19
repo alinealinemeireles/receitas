@@ -8,7 +8,7 @@ Este repositório reúne receitas tradicionais da família e organiza as melhore
 
 ## Objetivo
 
-Organizar e versionar receitas utilizando Git.
+Organizar e versionar receitas utilizando Git e GitHub.
 
 ## Objetivo do projeto
 
