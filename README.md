@@ -17,3 +17,5 @@ com o objetivo de praticar Git e GitHub,
 controlo de versões, branches e colaboração.
 
 Este projeto serve para praticar Git e GitHub.
+
+Projeto de receitas desenvolvido pela turma UC00617.
